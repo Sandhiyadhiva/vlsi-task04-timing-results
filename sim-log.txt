@@ -1,0 +1,6 @@
+== controller.v (ideal) ==
+SUMMARY,checks=25,failures=0
+RESULT,ALL PASS
+== controller_timed.v (delay-annotated) ==
+SUMMARY,checks=25,failures=0
+RESULT,ALL PASS

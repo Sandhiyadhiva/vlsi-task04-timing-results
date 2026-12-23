@@ -1,0 +1,40 @@
+   Number of public wire bits:       6
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  3
+     $_ANDNOT_                       1
+     $_NAND_                         1
+     $_SDFF_PP0_                     1
+
+2.26. Executing CHECK pass (checking for obvious problems).
+Checking module controller...
+Found and reported 0 problems.
+
+3. Executing LTP pass (find longest path).
+
+Longest topological path in controller (length=2):
+    0: \input_a
+    1: $abc$89$new_n5_ (via $abc$89$auto$blifparse.cc:386:parse_blif$90)
+    2: $abc$89$and$controller.v:17$3_Y (via $abc$89$auto$blifparse.cc:386:parse_blif$91)
+   ff: \q (via $auto$ff.cc:266:slice$88)
+
+4. Printing statistics.
+
+=== controller ===
+
+   Number of wires:                  8
+   Number of wire bits:              8
+   Number of public wires:           6
+   Number of public wire bits:       6
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  3
+     $_ANDNOT_                       1
+     $_NAND_                         1
+     $_SDFF_PP0_                     1
+
+End of script. Logfile hash: b2b3c19679, CPU: user 0.04s system 0.00s, MEM: 12.34 MB peak
+Yosys 0.33 (git sha1 2584903a060)
+Time spent: 56% 1x abc (0 sec), 10% 3x read_verilog (0 sec), ...

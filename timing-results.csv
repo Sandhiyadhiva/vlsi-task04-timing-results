@@ -1,0 +1,22 @@
+test_id,test_case,condition,expected,observed,pass_fail,evidence
+T1,Clock-to-output delay tCQ,measured=0.50 ns assumed=0.50 ns,0.50,0.50,PASS,timing-log.txt
+T2a,period=10.00 ns data launched 8.00 ns after edge,margin=2.00 ns slack=1.30 ns,1,1,PASS,timing-log.txt
+T2b,period=10.00 ns data launched 9.00 ns after edge,margin=1.00 ns slack=0.30 ns,1,1,PASS,timing-log.txt
+T2c,period=10.00 ns data launched 9.20 ns after edge,margin=0.80 ns slack=0.10 ns,1,1,PASS,timing-log.txt
+T2d,period=10.00 ns data launched 9.25 ns after edge,margin=0.75 ns slack=0.05 ns,1,1,PASS,timing-log.txt
+T2e,period=10.00 ns data launched 9.35 ns after edge,margin=0.65 ns slack=-0.05 ns,x,x,PASS,timing-log.txt
+T2f,period=10.00 ns data launched 9.40 ns after edge,margin=0.60 ns slack=-0.10 ns,x,x,PASS,timing-log.txt
+T2g,period=10.00 ns data launched 9.80 ns after edge,margin=0.20 ns slack=-0.50 ns,x,x,PASS,timing-log.txt
+T3a,period=10.00 ns data launched 1.00 ns after edge,margin=9.00 ns slack=8.30 ns,1,1,PASS,timing-log.txt
+T3b,period=5.00 ns data launched 1.00 ns after edge,margin=4.00 ns slack=3.30 ns,1,1,PASS,timing-log.txt
+T3c,period=2.50 ns data launched 1.00 ns after edge,margin=1.50 ns slack=0.80 ns,1,1,PASS,timing-log.txt
+T3d,period=2.00 ns data launched 1.00 ns after edge,margin=1.00 ns slack=0.30 ns,1,1,PASS,timing-log.txt
+T3e,period=1.80 ns data launched 1.00 ns after edge,margin=0.80 ns slack=0.10 ns,1,1,PASS,timing-log.txt
+T3f,period=1.75 ns data launched 1.00 ns after edge,margin=0.75 ns slack=0.05 ns,1,1,PASS,timing-log.txt
+T3g,period=1.65 ns data launched 1.00 ns after edge,margin=0.65 ns slack=-0.05 ns,x,x,PASS,timing-log.txt
+T3h,period=1.50 ns data launched 1.00 ns after edge,margin=0.50 ns slack=-0.20 ns,x,x,PASS,timing-log.txt
+T3i,period=1.20 ns data launched 1.00 ns after edge,margin=0.20 ns slack=-0.50 ns,x,x,PASS,timing-log.txt
+T4a,input changes 0.30 ns after edge,hold=0.10 ns,0,0,PASS,timing-log.txt
+T4b,input changes 0.11 ns after edge,hold=0.10 ns,0,0,PASS,timing-log.txt
+T4c,input changes 0.09 ns after edge,hold=0.10 ns,x,x,PASS,timing-log.txt
+T4d,input changes 0.05 ns after edge,hold=0.10 ns,x,x,PASS,timing-log.txt
